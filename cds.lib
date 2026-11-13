@@ -1,0 +1,3 @@
+SOFTINCLUDE /home/buet/cadence/IC615/share/cdssetup/cds.lib
+DEFINE tsmc18 /home/buet/cadence/TSMC180/Full_Flow_Lab_Lib_TSMC180_New/tsmc18
+DEFINE SRAM32x32_lib /home/buet/BaoBei/SRAM32x32/SRAM32x32_lib
