@@ -1,0 +1,53 @@
+﻿file,signal,event,time_ns,voltage,result,method
+read/load_sweep/WL_200ps_100fF_WithMarker_BLBLB.png,BLB,M6,3.25,1.84884,,Marker đọc trực tiếp trên ảnh
+read/load_sweep/WL_200ps_100fF_WithMarker_BLBLB.png,BL,M3,3.25,1.544,,Marker đọc trực tiếp trên ảnh
+read/load_sweep/WL_200ps_100fF_WithMarker_BLBLB.png,BLB-BL,Chênh lệch cùng thời điểm,3.25,,304.84 mV,Tính từ hai marker 3.25 ns
+write/diagnostics/WRITE_PRECH_Q_GLITCH.png,/I0/Q,M15,9.07627,475.241 nV,,Marker đọc trực tiếp trên ảnh
+lsa/sense_delay/SAE_DLL_50pct.png,SA_EN,M3 rising 50%,2.025,0.9,,Marker đọc trực tiếp trên ảnh
+lsa/sense_delay/SAE_DLL_50pct.png,DLL,M6 falling 50%,2.32347,0.9,,Marker đọc trực tiếp trên ảnh
+lsa/sense_delay/SAE_DLL_50pct.png,SA_EN→DLL,50%→50%,,,298.47 ps,(2.32347−2.025) ns
+lsa/sense_delay/DLL_LOW_MARKERS.png,DLL,M14,2.51278,183.228 mV,,Marker đọc trực tiếp trên ảnh
+lsa/sense_delay/DLL_50pct_V2.png,DLL,M17 falling 50%,2.28417,0.9,,Marker đọc trực tiếp trên ảnh
+lsa/sense_delay/DLL_50pct_V3.png,DLL,M20 falling 50%,2.24788,0.9,,Marker đọc trực tiếp trên ảnh
+integrated/debug/BL_DELTA_EARLY.png,SA_EN,Marker,4.52009,1.8,,Marker đọc trực tiếp trên ảnh
+integrated/debug/BL_DELTA_EARLY.png,BL,Marker,4.52009,1.62381,,Marker đọc trực tiếp trên ảnh
+integrated/debug/BL_DELTA_EARLY.png,BLB,Marker,4.52009,1.62815,,Marker đọc trực tiếp trên ảnh
+integrated/debug/BL_DELTA_LATE.png,SA_EN,Marker,4.95727,1.8,,Marker đọc trực tiếp trên ảnh
+integrated/debug/BL_DELTA_LATE.png,BL,Marker,4.95727,1.16205,,Marker đọc trực tiếp trên ảnh
+integrated/debug/BL_DELTA_LATE.png,BLB,Marker,4.95727,1.6204,,Marker đọc trực tiếp trên ảnh
+integrated/debug/SA_OFF_EQUAL_NODES.png,SA_EN,Marker,4.15,0,,Marker đọc trực tiếp trên ảnh
+integrated/debug/SA_OFF_EQUAL_NODES.png,BL,Marker,4.15,1.66478,,Marker đọc trực tiếp trên ảnh
+integrated/debug/SA_OFF_EQUAL_NODES.png,BLB,Marker,4.15,1.66478,,Marker đọc trực tiếp trên ảnh
+integrated/debug/SA_OFF_EQUAL_NODES.png,DLL,Marker,4.15,1.66794,,Marker đọc trực tiếp trên ảnh
+integrated/debug/SA_OFF_EQUAL_NODES.png,DLLB,Marker,4.15,1.66794,,Marker đọc trực tiếp trên ảnh
+integrated/read_write/READ1_Q_DLL_MARKERS.png,Q,Marker,24.5,1.79926,,Marker đọc trực tiếp trên ảnh
+integrated/read_write/READ1_Q_DLL_MARKERS.png,QB,Marker,24.5,18.6168 mV,,Marker đọc trực tiếp trên ảnh
+integrated/read_write/READ1_Q_DLL_MARKERS.png,Q,Marker,29.5,1.79766,,Marker đọc trực tiếp trên ảnh
+integrated/read_write/READ1_Q_DLL_MARKERS.png,QB,Marker,29.5,596.682 µV,,Marker đọc trực tiếp trên ảnh
+integrated/read_write/READ1_Q_DLL_MARKERS.png,DLL,Marker,29,1.79997,,Marker đọc trực tiếp trên ảnh
+integrated/read_write/READ1_Q_DLL_MARKERS.png,DLLB,Marker,29,712.071 µV,,Marker đọc trực tiếp trên ảnh
+integrated/rpass/READ0_READ1_MARKERS.png,DLL,Marker,9.5,332.825 µV,,Marker đọc trực tiếp trên ảnh
+integrated/rpass/READ0_READ1_MARKERS.png,DLLB,Marker,9.5,1.79952,,Marker đọc trực tiếp trên ảnh
+integrated/rpass/READ0_READ1_MARKERS.png,DLL,Marker,29.5,1.79731,,Marker đọc trực tiếp trên ảnh
+integrated/rpass/READ0_READ1_MARKERS.png,DLLB,Marker,29.5,1.95473 mV,,Marker đọc trực tiếp trên ảnh
+control_unit/wclk_delay/WCLK_RISE_50pct.png,CLK,M6 rising 50%,10.025,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/wclk_delay/WCLK_RISE_50pct.png,WCLK,M9 rising 50%,10.14866,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/wclk_delay/WCLK_RISE_50pct.png,CLK→WCLK,Rising delay,,,123.66 ps,(10.14866−10.025) ns
+control_unit/wclk_delay/WCLK_FALL_50pct.png,CLK,M12 falling 50%,20.075,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/wclk_delay/WCLK_FALL_50pct.png,WCLK,M15 falling 50%,20.17853,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/wclk_delay/WCLK_FALL_50pct.png,CLK→WCLK,Falling delay,,,103.53 ps,(20.17853−20.075) ns
+control_unit/sa_enable/SAE_RISE_50pct.png,SA_EN,M32 rising 50%,30.46334,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/sa_enable/WCLK_SAE_50pct.png,WCLK,M35 rising 50%,30.21189,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/sa_enable/WCLK_SAE_50pct.png,SA_EN,M32 rising 50%,30.46334,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/sa_enable/CLK_WCLK_SAE_50pct.png,WCLK,M35 rising 50%,30.21189,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/sa_enable/CLK_WCLK_SAE_50pct.png,SA_EN,M32 rising 50%,30.46334,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/sa_enable/CLK_WCLK_SAE_50pct.png,CLK,M38 rising 50%,30.025,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/sa_enable/CLK_WCLK_SAE_50pct.png,CLK→WCLK,Rising delay,,,186.89 ps,(30.21189−30.025) ns
+control_unit/sa_enable/CLK_WCLK_SAE_50pct.png,WCLK→SA_EN,Rising delay,,,251.45 ps,(30.46334−30.21189) ns
+control_unit/sa_enable/CLK_WCLK_SAE_50pct.png,CLK→SA_EN,Rising delay,,,438.34 ps,(30.46334−30.025) ns
+control_unit/non_overlap/READ_END_50pct.png,CLK,M41 falling 50%,40.075,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/non_overlap/READ_END_50pct.png,RPASS,M56 rising 50%,40.10879,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/non_overlap/READ_END_50pct.png,PRCHB,M53 falling 50%,40.16756,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/non_overlap/READ_END_50pct.png,READ_ACTIVE,M59 falling 50%,40.18758,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/non_overlap/READ_END_50pct.png,WCLK,M47 falling 50%,40.18829,0.9,,Marker đọc trực tiếp trên ảnh
+control_unit/non_overlap/READ_END_50pct.png,SA_EN,M44 falling 50%,40.30836,0.9,,Marker đọc trực tiếp trên ảnh

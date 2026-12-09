@@ -1,0 +1,22 @@
+﻿NGUỒN ẢNH VÀ GIỚI HẠN — 05/12/2026
+
+Đã mở và xem trực tiếp toàn bộ 13 ảnh ban đầu trong read, TG, write.
+Đã tìm 111 ảnh PNG tên chuẩn từ 30/11 đến 05/12 trong:
+C:\Users\tamnm\OneDrive\Pictures\Screenshots
+Đã phân loại toàn bộ 111 ảnh qua các bảng xem; chọn 99 ảnh waveform/cấu hình SRAM liên quan, loại 12 ảnh không phù hợp (not_imported.csv).
+Các marker quan trọng được mở ảnh gốc và đọc riêng. Ảnh cấu hình chưa đọc rõ mọi linh kiện chỉ được ghi là hỗ trợ sơ đồ, không suy đoán W/L.
+Mỗi ảnh mới được sao chép nguyên byte vào portfolio; nguồn Windows có thể kiểm tra theo file_changes.csv.
+Tìm thấy đủ các nhóm được yêu cầu trên máy: LSA, cực tính đầu ra, single-cell read 0/read 1, tích hợp RPASS, TB_CU, delay WCLK, SA_EN và kiểm tra non-overlap.
+
+Cuộc trò chuyện nguồn:
+https://chatgpt.com/c/6af1bfba-52c0-83ec-acbc-a475129f195a
+Công cụ đọc chat chỉ trả 5 lượt gần nhất, không có cursor lịch sử; nội dung ảnh đính kèm bị lược bỏ.
+Trình duyệt mở được chat và thấy 3 ảnh Explorer cuối (không phải waveform mới), tương ứng Screenshots 210359/210507/210516 ngày 05/12. Đã kiểm tra thư mục thật thay vì nhập ảnh chụp thư mục.
+Lịch sử cũ trên trang dừng ở trạng thái tải tin nhắn; tải blob bằng công cụ không hỗ trợ, nút tải xuống không trả được tệp qua công cụ.
+Vì vậy không thu trực tiếp được byte của ảnh chỉ tồn tại trong chat và không có bản trên Windows; không khẳng định toàn bộ ảnh lịch sử chat đã được lấy đủ.
+Ảnh đính kèm trong lượt hỏi reset LSA và các ảnh chat cũ về LSA/read 0/read 1/integrated/RPASS/delay: không có mã tệp hoặc nội dung ảnh từ công cụ để đối chiếu 1–1. Các bản Windows cùng chủ đề đã được lưu, nhưng chưa xác nhận chúng bao phủ từng attachment trong chat.
+Không tạo ảnh thay thế, không chụp lại waveform từ hình thu nhỏ, không khôi phục dữ liệu không truy cập được.
+
+ĐIỂM HIỆU CHỈNH ĐÃ XÁC MINH
+Marker M35 trong Screenshot 2026-12-05 195849.png là 30.21189 ns (đã phóng to đọc), không phải 30.21119 ns trong tóm tắt chat.
+Marker M32 SA_EN=30.46334 ns và M53 PRCHB=40.16756 ns khớp ảnh.
