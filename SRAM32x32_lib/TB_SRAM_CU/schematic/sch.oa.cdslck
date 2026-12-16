@@ -6,11 +6,11 @@
 LockStakeVersion               1.1
 LoginName                      buet
 HostName                       cadence
-ProcessIdentifier              3308
-ProcessCreationTime_UTC        1796755604
-ProcessCreationTime_Readable   Wed Dec  9 00:46:44 2026 BDT
+ProcessIdentifier              8297
+ProcessCreationTime_UTC        1796913196
+ProcessCreationTime_Readable   Thu Dec 10 20:33:16 2026 BDT
 AppIdentifier                  OA File System Design Manager
 OSType                         unix
 ReasonForPlacingEditLock       OpenAccess edit lock
 FilePathUsedToEditLock         /home/buet/BaoBei/SRAM32x32/SRAM32x32_lib/TB_SRAM_CU/schematic/sch.oa.cdslck.dirlck
-TimeEditLocked                 Wed Dec  9 00:47:48 2026 BDT
+TimeEditLocked                 Sun Dec 13 12:27:37 2026 BDT

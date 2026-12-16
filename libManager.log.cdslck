@@ -6,11 +6,11 @@
 LockStakeVersion               1.1
 LoginName                      buet
 HostName                       cadence
-ProcessIdentifier              8366
-ProcessCreationTime_UTC        1796913197
-ProcessCreationTime_Readable   Thu Dec 10 20:33:17 2026 BDT
+ProcessIdentifier              3389
+ProcessCreationTime_UTC        1797147188
+ProcessCreationTime_Readable   Sun Dec 13 13:33:08 2026 BDT
 AppIdentifier                  /home/buet/cadence/IC615/tools/dfII/bin/32bit/libManager
 OSType                         lnx86
 ReasonForPlacingEditLock       log file
 FilePathUsedToEditLock         /home/buet/BaoBei/SRAM32x32/libManager.log
-TimeEditLocked                 Thu Dec 10 20:35:28 2026 BDT
+TimeEditLocked                 Sun Dec 13 13:33:29 2026 BDT
